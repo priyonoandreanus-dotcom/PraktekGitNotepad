@@ -2,4 +2,4 @@ Nama	: Andre Joko
 Umur	:24
 Pekerjaan : Pelajar/Mahasiswa
 Alamat	: Matani
-
+Hobby	: Berburu
